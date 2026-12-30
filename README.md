@@ -1,4 +1,4 @@
-# ABCBARTA
+# ABC Barta
 
 **এবিসি বার্তা**-এর অফিসিয়াল অ্যান্ড্রয়েড অ্যাপ।
 The official Android app of [abcbarta.com](https://www.abcbarta.com/), a Bangla online newspaper.
